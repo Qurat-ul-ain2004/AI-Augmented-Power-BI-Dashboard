@@ -1,0 +1,20 @@
+INSIGHT TYPE: Sales
+INSIGHT: Total sales of 78,592,678.30 INR with 120,378 orders results in an average order value of 652.88 INR, while a cancellation rate of 14.28% indicates a significant portion of orders are not completed.
+RECOMMENDATION: Implement targeted order confirmation and fulfillment checks to reduce cancellations and improve average order value.
+------------------------------------------------------------
+INSIGHT TYPE: Category
+INSIGHT: The Set category generated 39,204,124.03 INR, representing roughly half of overall sales.
+RECOMMENDATION: Allocate additional marketing resources to the Set category and explore expanding its product range to capture more market share.
+------------------------------------------------------------
+INSIGHT TYPE: Geography
+INSIGHT: Maharashtra contributed 13,335,534.14 INR in sales, accounting for about 17% of total sales value.
+RECOMMENDATION: Focus regional marketing efforts and inventory planning on Maharashtra to capitalize on its strong sales performance.
+------------------------------------------------------------
+INSIGHT TYPE: Forecast
+INSIGHT: Linear regression forecasts 7-day sales of 4,611,594.11 INR with MAE 62,921.87 INR, RMSE 97,987.13 INR, MAPE 10.66%, and R2 0.1456, indicating moderate predictive accuracy.
+RECOMMENDATION: Enhance the model by incorporating additional predictors such as promotional calendars and seasonality, and regularly validate forecast accuracy against actual sales.
+------------------------------------------------------------
+INSIGHT TYPE: Anomaly
+INSIGHT: Isolation Forest identified three anomalous sales days: high sales on 2022-03-31 and 2022-04-01, and low sales on 2022-06-29.
+RECOMMENDATION: Investigate these dates using transaction logs, marketing activity, and external events to determine underlying causes and adjust future planning.
+------------------------------------------------------------
